@@ -4,30 +4,30 @@ A full-stack social media application where users can create posts with text or 
 GitHub Repository: https://github.com/vivekrawat70602441-cyber/3W-Social-App
 
 Features
-User signup and login
-Secure authentication using HTTP-only cookies and JWT
-Create text and image posts
-View a chronological community feed
-Like and unlike posts
-Add comments
-Delete posts owned by the current user
-Image uploads through Cloudinary
-Responsive React interface
-Tech Stack
-Frontend
-React 19
-Vite
-React Router
-Axios
-Lucide React
-CSS
-Backend
-Node.js
-Express
-MongoDB
-Mongoose
-JWT
-bcrypt
-Multer
-Cloudinary
+   User signup and login
+   Secure authentication using HTTP-only cookies and JWT
+   Create text and image posts
+   View a chronological community feed
+   Like and unlike posts
+   Add comments
+   Delete posts owned by the current user
+   Image uploads through Cloudinary
+   Responsive React interface
+   Tech Stack
+    Frontend
+    React 19
+    Vite
+    React Router
+    Axios
+    Lucide React
+    CSS
+  Backend
+   Node.js
+   Express
+   MongoDB
+   Mongoose
+   JWT
+   bcrypt
+   Multer
+   Cloudinary
 
