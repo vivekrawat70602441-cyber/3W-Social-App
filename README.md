@@ -1,9 +1,10 @@
-3W Social App
-A full-stack social media application where users can create posts with text or images, like posts, comment, and delete their own posts.
+#3W Social App
+
+##A full-stack social media application where users can create posts with text or images, like posts, comment, and delete their own posts.
 
 GitHub Repository: https://github.com/vivekrawat70602441-cyber/3W-Social-App
 
-Features
+##Features
    User signup and login
    Secure authentication using HTTP-only cookies and JWT
    Create text and image posts
