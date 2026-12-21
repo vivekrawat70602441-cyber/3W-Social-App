@@ -30,25 +30,4 @@ JWT
 bcrypt
 Multer
 Cloudinary
-Project Structure
-3W-Social-App/
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── context/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── styles/
-│   ├── public/
-│   └── package.json
-├── backend/
-│   ├── config/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── utils/
-│   ├── app.js
-│   ├── server.js
-│   └── package.json
-└── .gitignore
+
