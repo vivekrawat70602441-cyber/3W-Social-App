@@ -4,7 +4,6 @@ import { LogIn } from 'lucide-react';
 import { ChevronDown, UserRound, Mail, LogOut } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import './ProfileMenu.css';
-import Login from '../../pages/Login';
 
 function ProfileMenu() {
     const { user, logout } = useAuth();
