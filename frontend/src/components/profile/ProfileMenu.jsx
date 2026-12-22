@@ -11,7 +11,7 @@ function ProfileMenu() {
     const [isOpen, setIsOpen] = useState(false);
     const menuRef = useRef(null);
 
-    const profileImage = user?.profileImage || user?.avtar || user?.image || "";
+    const profileImage = user?.profileImage || user?.avatar || user?.image || "";
     const usernameInitial = user?.username?.charAt(0)?.toUpperCase() || "U";
 
     useEffect(() => {
